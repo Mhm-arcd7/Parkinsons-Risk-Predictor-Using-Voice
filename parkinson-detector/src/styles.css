@@ -1,0 +1,265 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0b0f1a;
+  color: white;
+  overflow: hidden;
+}
+
+/* ===== MAIN PAGE ===== */
+.page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ===== GLASS CARD ===== */
+.card {
+  position: relative;
+  z-index: 2;
+  width: 420px;
+  padding: 32px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.card h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 28px;
+}
+
+/* ===== BUTTONS ===== */
+.record-btn,
+.stop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.record-btn {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  color: #020617;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.45);
+}
+
+.record-btn:hover {
+  transform: translateY(-2px);
+}
+
+.stop-btn {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+  color: white;
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.45);
+}
+
+/* ===== PROGRESS ===== */
+.progress-box {
+  margin-top: 24px;
+}
+
+.progress-box p {
+  font-size: 13px;
+  color: #cbd5f5;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+}
+
+/* ===== RESULT ===== */
+.result {
+  margin-top: 22px;
+  padding: 14px;
+  border-radius: 14px;
+  font-weight: 600;
+}
+
+.result.ok {
+  background: rgba(34, 197, 94, 0.18);
+  color: #4ade80;
+}
+
+.result.bad {
+  background: rgba(239, 68, 68, 0.18);
+  color: #f87171;
+}
+
+/* ===== MODAL ===== */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal {
+  width: 340px;
+  padding: 22px;
+  border-radius: 18px;
+  background: #020617;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.8);
+}
+
+.modal h2 {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.modal ul {
+  list-style: disc;
+  padding-left: 18px;
+  color: #cbd5f5;
+  font-size: 14px;
+}
+
+.modal-actions {
+  margin-top: 18px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-actions button {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-actions .start {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+  color: #020617;
+  font-weight: 600;
+}
+
+/* ===== WAVES ===== */
+.wave-container {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.wave {
+  position: absolute;
+  width: 200%;
+  opacity: 0.18;
+  bottom: 0;
+}
+.result-section{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  align-items:center;
+}
+
+.back-btn{
+  padding:10px 18px;
+  border:none;
+  border-radius:999px;
+  background:linear-gradient(135deg,#22d3ee,#3b82f6);
+  color:#020617;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.2s ease;
+}
+
+.back-btn:hover{
+  transform:translateY(-2px);
+}
+.countdown{
+  margin-top:15px;
+  font-size:22px;
+  font-weight:bold;
+  color:#22d3ee;
+}
+
+.record-message{
+  margin-top:10px;
+  font-size:16px;
+  color:#4ade80;
+}
+
+.download-btn{
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+border:none;
+padding:10px 20px;
+border-radius:25px;
+color:white;
+font-weight:600;
+cursor:pointer;
+margin-right:10px;
+transition:0.3s;
+}
+
+.download-btn:hover{
+transform:scale(1.05);
+}
+
+.report-buttons{
+display:flex;
+gap:10px;
+justify-content:center;
+margin-top:15px;
+}
+
+.download-btn{
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+border:none;
+padding:10px 20px;
+border-radius:25px;
+color:white;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.download-btn:hover{
+transform:scale(1.05);
+}
